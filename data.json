@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T07:53:22.401268-05:00",
+  "generated_at": "2026-12-03T12:02:00.695007-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-01T08:00:00-05:00",
-    "end": "2026-12-02T08:00:00-05:00",
-    "purpose": "Green & Gold for Life is Good Playmaker Project"
+    "start": "2026-12-03T08:00:00-05:00",
+    "end": "2026-12-04T08:00:00-05:00",
+    "purpose": "White & Green for Friends of the Public Garden"
   },
   "colors": [
-    "green",
-    "gold"
+    "white",
+    "green"
   ]
 }
