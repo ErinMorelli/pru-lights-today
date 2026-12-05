@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-05T06:32:36.737340-05:00",
+  "generated_at": "2026-12-05T14:56:17.975340-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-04T08:00:00-05:00",
-    "end": "2026-12-05T08:00:00-05:00",
-    "purpose": "Blue for Hanukkah"
+    "start": "2026-12-05T08:00:00-05:00",
+    "end": "2026-12-06T08:00:00-05:00",
+    "purpose": "Blue & Green for New England Donor Services"
   },
   "colors": [
-    "blue"
+    "blue",
+    "green"
   ]
 }
