@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T06:27:06.970086-05:00",
+  "generated_at": "2026-12-06T14:55:39.551557-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-05T08:00:00-05:00",
-    "end": "2026-12-06T08:00:00-05:00",
-    "purpose": "Blue & Green for New England Donor Services"
+    "start": "2026-12-06T08:00:00-05:00",
+    "end": "2026-12-07T08:00:00-05:00",
+    "purpose": "Orange & Green for Associates of the Boston Public Library"
   },
   "colors": [
-    "blue",
+    "orange",
     "green"
   ]
 }
