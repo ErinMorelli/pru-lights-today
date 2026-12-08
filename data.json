@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-07T22:59:52.018069-05:00",
+  "generated_at": "2026-12-08T12:44:34.399675-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-07T08:00:00-05:00",
-    "end": "2026-12-08T08:00:00-05:00",
-    "purpose": "Blue & Gold for Angel Flight"
+    "start": "2026-12-08T08:00:00-05:00",
+    "end": "2026-12-09T08:00:00-05:00",
+    "purpose": "Blue, Teal & White for Save the Harbor / Save the Bay"
   },
   "colors": [
     "blue",
-    "gold"
+    "teal",
+    "white"
   ]
 }
