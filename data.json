@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T07:45:33.596547-05:00",
+  "generated_at": "2026-12-07T22:59:52.018069-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-06T08:00:00-05:00",
-    "end": "2026-12-07T08:00:00-05:00",
-    "purpose": "Orange & Green for Associates of the Boston Public Library"
+    "start": "2026-12-07T08:00:00-05:00",
+    "end": "2026-12-08T08:00:00-05:00",
+    "purpose": "Blue & Gold for Angel Flight"
   },
   "colors": [
-    "orange",
-    "green"
+    "blue",
+    "gold"
   ]
 }
