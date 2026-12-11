@@ -1,12 +1,14 @@
 {
-  "generated_at": "2026-12-11T00:23:39.352091-05:00",
+  "generated_at": "2026-12-11T17:56:26.979880-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-10T08:00:00-05:00",
-    "end": "2026-12-11T08:00:00-05:00",
-    "purpose": "Red for Dress for Success"
+    "start": "2026-12-11T08:00:00-05:00",
+    "end": "2026-12-12T08:00:00-05:00",
+    "purpose": "White, Pink & Maroon for Pawsitively 4Pink"
   },
   "colors": [
-    "red"
+    "white",
+    "pink",
+    "maroon"
   ]
 }
