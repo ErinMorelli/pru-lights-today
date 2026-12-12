@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T17:56:26.979880-05:00",
+  "generated_at": "2026-12-12T08:52:21.824505-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-11T08:00:00-05:00",
-    "end": "2026-12-12T08:00:00-05:00",
-    "purpose": "White, Pink & Maroon for Pawsitively 4Pink"
+    "start": "2026-12-12T08:00:00-05:00",
+    "end": "2026-12-13T08:00:00-05:00",
+    "purpose": "Blue, Pink, & Gold for The Gillian Remy Stepping Strong Center for Trauma Innovation"
   },
   "colors": [
-    "white",
+    "blue",
     "pink",
-    "maroon"
+    "gold"
   ]
 }
