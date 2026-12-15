@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-14T04:26:36.802289-05:00",
+  "generated_at": "2026-12-15T04:34:19.604495-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-13T08:00:00-05:00",
-    "end": "2026-12-14T08:00:00-05:00",
-    "purpose": "Blue, Orange & Green for Read to a Child Inc."
+    "start": "2026-12-14T08:00:00-05:00",
+    "end": "2026-12-15T08:00:00-05:00",
+    "purpose": "Blue & White for DEAF, Inc."
   },
   "colors": [
     "blue",
-    "orange",
-    "green"
+    "white"
   ]
 }
