@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T06:42:27.383976-05:00",
+  "generated_at": "2026-12-20T11:54:27.626015-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-19T08:00:00-05:00",
-    "end": "2026-12-20T08:00:00-05:00",
-    "purpose": "Teal, Orange, & Green for Association for Autism and Neurodiversity"
+    "start": "2026-12-20T08:00:00-05:00",
+    "end": "2026-12-21T08:00:00-05:00",
+    "purpose": "Blue, Orange & Red for Hamilton-Garrett Center for Music & Arts"
   },
   "colors": [
-    "teal",
+    "blue",
     "orange",
-    "green"
+    "red"
   ]
 }
