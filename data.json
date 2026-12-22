@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T00:44:37.919252-05:00",
+  "generated_at": "2026-12-22T08:34:29.126781-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-21T08:00:00-05:00",
-    "end": "2026-12-22T08:00:00-05:00",
-    "purpose": "Red for Victory Programs"
+    "start": "2026-12-22T08:00:00-05:00",
+    "end": "2026-12-23T08:00:00-05:00",
+    "purpose": "Blue for Cancer Education and Research Institute"
   },
   "colors": [
-    "red"
+    "blue"
   ]
 }
