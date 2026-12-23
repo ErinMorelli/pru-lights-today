@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-23T04:37:34.117770-05:00",
+  "generated_at": "2026-12-23T13:43:23.276330-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-22T08:00:00-05:00",
-    "end": "2026-12-23T08:00:00-05:00",
-    "purpose": "Blue for Cancer Education and Research Institute"
+    "start": "2026-12-23T08:00:00-05:00",
+    "end": "2026-12-24T08:00:00-05:00",
+    "purpose": "Teal & Gold for Three Squares New England"
   },
   "colors": [
-    "blue"
+    "teal",
+    "gold"
   ]
 }
