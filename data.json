@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-26T04:28:29.432712-05:00",
+  "generated_at": "2026-12-26T12:24:07.691423-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-25T08:00:00-05:00",
-    "end": "2026-12-26T08:00:00-05:00",
-    "purpose": "Red & Green for Christmas"
+    "start": "2026-12-26T08:00:00-05:00",
+    "end": "2026-12-27T08:00:00-05:00",
+    "purpose": "Purple for REACH Beyond Domestic Violence"
   },
   "colors": [
-    "red",
-    "green"
+    "purple"
   ]
 }
