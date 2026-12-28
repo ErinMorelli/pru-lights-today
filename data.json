@@ -1,14 +1,12 @@
 {
-  "generated_at": "2026-12-28T05:54:28.443448-05:00",
+  "generated_at": "2026-12-28T17:01:08.693312-05:00",
   "has_event": true,
   "event": {
-    "start": "2026-12-27T08:00:00-05:00",
-    "end": "2026-12-28T08:00:00-05:00",
-    "purpose": "White, Green & Purple for Behavioral Health Network"
+    "start": "2026-12-28T08:00:00-05:00",
+    "end": "2026-12-29T08:00:00-05:00",
+    "purpose": "Purple for Epilepsy Foundation New England"
   },
   "colors": [
-    "white",
-    "green",
     "purple"
   ]
 }
