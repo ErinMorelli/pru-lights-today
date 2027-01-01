@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-31T16:12:54.701947-05:00",
-  "has_event": true,
-  "event": {
-    "start": "2026-12-31T08:00:00-05:00",
-    "end": "2027-01-01T08:00:00-05:00",
-    "purpose": "Gold for New Year’s Eve"
-  },
-  "colors": [
-    "gold"
-  ]
+  "generated_at": "2027-01-01T00:38:49.531375-05:00",
+  "has_event": false,
+  "event": null,
+  "colors": []
 }
